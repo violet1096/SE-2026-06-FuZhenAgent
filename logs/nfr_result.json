@@ -1,0 +1,40 @@
+{
+  "nfr01": {
+    "samples": 60,
+    "p50_ms": 1.06,
+    "p95_ms": 17.2,
+    "max_ms": 25.57,
+    "avg_ms": 4.31,
+    "limit_ms": 1000,
+    "pass": true
+  },
+  "nfr02": {
+    "users": 20,
+    "rounds_per_user": 3,
+    "requests": 60,
+    "wall_s": 1.061,
+    "errors": 0,
+    "p50_ms": 530.03,
+    "p95_ms": 1053.53,
+    "max_ms": 1055.88,
+    "throughput_rps": 56.6,
+    "limit_p95_ms": 2000,
+    "pass": true
+  },
+  "nfr04": {
+    "state_before_confirm": "CONFIRM",
+    "card": null,
+    "pass": true
+  },
+  "nfr05": {
+    "log_lines": 930,
+    "leaked": [],
+    "pass": true
+  },
+  "nfr06": {
+    "turns": 10,
+    "limit": 10,
+    "state": "DONE",
+    "pass": true
+  }
+}
