@@ -1,0 +1,22 @@
+{
+  "bubble_px": 20.4,
+  "bubble_color": "rgb(17, 24, 39)",
+  "bubble_bg": "rgb(241, 244, 249)",
+  "result_px": 26.4,
+  "result_color": "rgb(17, 24, 39)",
+  "result_bg": "rgb(247, 253, 249)",
+  "input_px": 20.4,
+  "input_color": "rgb(17, 24, 39)",
+  "input_bg": "rgb(255, 255, 255)",
+  "chip_px": 19,
+  "button_px": 20,
+  "body_px": 20,
+  "viewport": [
+    1440,
+    900
+  ],
+  "tap_target_send": [
+    84,
+    59
+  ]
+}
