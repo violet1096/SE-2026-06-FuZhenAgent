@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复诊小助手 · 面向银发群体的复诊事项协同办理智能体</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">复</span>
+    <div>
+      <h1>复诊小助手</h1>
+      <p>帮您把复诊的事一次办完</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="fontUp" class="ghost" title="放大字号">字更大</button>
+    <button id="resetBtn" class="ghost">重新开始</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="chat-panel" aria-label="对话区">
+    <div id="messages" class="messages"></div>
+    <div id="confirmArea" class="confirm-area"></div>
+    <div id="quick" class="quick"></div>
+    <form id="composer" class="composer" autocomplete="off">
+      <button type="button" id="mic" class="mic" aria-label="语音输入">
+        <span class="mic-icon">🎤</span><span id="micText">说话</span>
+      </button>
+      <input id="input" name="text" placeholder="点这里打字，或按“说话”" autocomplete="off">
+      <button type="submit" class="send">发送</button>
+    </form>
+    <p id="hint" class="hint">第一次用？可以直接说：“我下周想去医院复诊，帮我安排一下，出发前提醒我，再告诉女儿。”</p>
+  </section>
+
+  <aside class="side-panel">
+    <div class="card progress-card">
+      <div class="card-head">
+        <h2>办理进度</h2>
+        <span id="progressText">0 / 7</span>
+      </div>
+      <div class="bar"><i id="progressBar" style="width:0%"></i></div>
+      <p id="stateText" class="state">还没有开始</p>
+    </div>
+
+    <div id="planCard" class="card plan-card" hidden>
+      <div class="card-head"><h2>办理计划</h2><span id="planMeta"></span></div>
+      <ol id="planSteps" class="steps"></ol>
+    </div>
+
+    <div id="resultCard" class="card result-card" hidden></div>
+  </aside>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
