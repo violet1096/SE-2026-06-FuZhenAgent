@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "U01",
+      "name": "张桂芝",
+      "age": 72,
+      "phone": "135****2208",
+      "default_family": "F01",
+      "recurring_schedules": [
+        {"weekday": 0, "start": "09:00", "end": "11:00", "title": "社区免费体检"},
+        {"weekday": 3, "start": "14:00", "end": "16:00", "title": "老年大学书法课"}
+      ],
+      "fixed_schedules": [
+        {"offset": 2, "start": "09:00", "end": "11:30", "title": "孙子家长会"}
+      ],
+      "families": [
+        {"id": "F01", "name": "张丽", "relation": "女儿", "phone": "138****6621"},
+        {"id": "F02", "name": "张强", "relation": "儿子", "phone": "139****3382"}
+      ]
+    },
+    {
+      "id": "U02",
+      "name": "李长顺",
+      "age": 78,
+      "phone": "136****7719",
+      "default_family": "F03",
+      "recurring_schedules": [],
+      "fixed_schedules": [],
+      "families": [
+        {"id": "F03", "name": "李娜", "relation": "女儿", "phone": "137****5510"}
+      ]
+    }
+  ],
+  "transports": {
+    "公交": {"speed_kmh": 15, "wait_min": 8},
+    "打车": {"speed_kmh": 25, "wait_min": 6},
+    "家人开车": {"speed_kmh": 22, "wait_min": 3},
+    "步行": {"speed_kmh": 4, "wait_min": 0}
+  },
+  "buffer_min": 20
+}
